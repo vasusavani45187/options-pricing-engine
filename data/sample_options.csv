@@ -1,0 +1,10 @@
+contract_id,option_type,S,K,T,r,q,sigma,notes
+SYN_ATM_CALL,call,100.0,100.0,1.0,0.05,0.00,0.20,Synthetic ATM 1Y call (zero dividend)
+SYN_ATM_PUT,put,100.0,100.0,1.0,0.05,0.00,0.20,Synthetic ATM 1Y put (zero dividend)
+SYN_ITM_CALL,call,120.0,100.0,0.5,0.04,0.02,0.25,Synthetic ITM 6M call with 2% dividend
+SYN_ITM_PUT,put,80.0,100.0,1.0,0.05,0.00,0.25,Synthetic deep ITM put (early exercise candidate)
+SYN_OTM_CALL,call,90.0,110.0,0.25,0.04,0.00,0.30,Synthetic 3M OTM call
+SYN_OTM_PUT,put,110.0,90.0,0.5,0.03,0.01,0.22,Synthetic 6M OTM put
+SYN_DIV_CALL,call,125.0,100.0,1.0,0.04,0.05,0.20,Synthetic ITM call with 5% continuous dividend
+SYN_ZERO_VOL_CALL,call,105.0,100.0,1.0,0.05,0.00,0.00,Synthetic zero-volatility boundary call
+SYN_EXPIRY_PUT,put,92.0,100.0,0.0,0.05,0.00,0.20,Synthetic at-expiration boundary put
